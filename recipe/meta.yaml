@@ -1,5 +1,5 @@
 {% set name = "libcublas" %}
-{% set version = "13.10.0.20" %}
+{% set version = "13.11.0.59" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "6da2dd456733bc45235e344a6e6aab3e8f43fb775a835c5dc432f4a1fc9f93d2" %}  # [linux64]
-{% set sha256 = "b3bd7cff0eeb8b114164534a5c92c1496917dac65653c4e51d29b63d55cd42d6" %}  # [aarch64]
-{% set sha256 = "468d90ff5680fd08fd9130e6e443c6e0c934f2f98b6ae4189960b9d9039e8969" %}  # [win64]
-{% set sha256 = "346c7a5a18b2b1955b48d8a9daf7b7090eba3175e3b721538b2b41ac61954685" %}  # [win and arm64]
+{% set sha256 = "ac479efa183ae2e7913b4fe13299ad5c093613b525f88e55433d9c7ffda04ed1" %}  # [linux64]
+{% set sha256 = "098ae392605094a4eefef012fe39b1dabdb8df9e92639e1d997c946d6f1b3d20" %}  # [aarch64]
+{% set sha256 = "4519f1f5e6db7659b2b586cdfbdffa27a1f67366b47f62adbf31a41b8c088ee8" %}  # [win64]
+{% set sha256 = "a5ecda39bcd7b39cf376cf4c7fce69582c5fc0196c2edd9be3c2243d8cd42f45" %}  # [win and arm64]
 
 package:
   name: {{ name }}-split
